@@ -1,0 +1,18 @@
+update-ticks: 10
+furniture:
+  default-scale: 0.25
+  scales:
+    bms_cursed_archivist:cursed_archivist_chest: 0.5
+    bms_dark_loyal:dark_loyal_chest: 0.5
+    bms_dragon_mecha_overlord:dragon_mecha_overlord_chest: 0.5
+    bms_eagle_ascendant:eagle_ascendant_chest: 0.5
+    bms_imperial_drakegoat:imperial_drakegoat_chest: 0.5
+  y-offsets:
+    bms_cursed_archivist:cursed_archivist_chest: 1.25
+    bms_dark_loyal:dark_loyal_chest: 0.5
+    bms_dragon_mecha_overlord:dragon_mecha_overlord_chest: 0.75
+    bms_eagle_ascendant:eagle_ascendant_chest: 0.65
+    bms_imperial_drakegoat:imperial_drakegoat_chest: 0.25
+hud:
+  enabled: true
+  water-placeholder: '%thirstbar_water_percentage%'

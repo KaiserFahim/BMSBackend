@@ -1,0 +1,12 @@
+name: BMSBackend
+version: 1.0.0
+main: net.bms.bedrock.BMSBackend
+api-version: '1.21'
+softdepend: [floodgate, PlaceholderAPI, MythicHUD]
+commands:
+  bmshud:
+    description: Show or hide the Bedrock HUD
+    usage: /bmshud on|off|reload
+permissions:
+  bmsbackend.admin:
+    default: op

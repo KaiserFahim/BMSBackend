@@ -1,0 +1,27 @@
+{
+  "name": "BMSBackend",
+  "repo": "BMSBackend",
+  "version": "1.0.0",
+  "live": true,
+  "artifact": "artifacts/BMSBackend-1.0.0.jar",
+  "sha256": "b4fb058fa1dc324de5b6eefe2bc2aff907e5aa4f0c8498e8a2c66af6210efd43",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "net/bms/bedrock/BedrockPlaceholders",
+      "source": "G:\\BMS-Bedrock-Pipeline\\backend\\src\\net\\bms\\bedrock\\BedrockPlaceholders.java",
+      "sha256": "d723eae3db7b2c22a0dd0a72a9c9043543070a60d3f794966e23a4a072629537",
+      "alternatives": []
+    },
+    {
+      "class": "net/bms/bedrock/BMSBackend",
+      "source": "G:\\BMS-Bedrock-Pipeline\\backend\\src\\net\\bms\\bedrock\\BMSBackend.java",
+      "sha256": "094ed422160289478827551ac5c23a49d1e62fe8f5f03391e82a84413f44265e",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
